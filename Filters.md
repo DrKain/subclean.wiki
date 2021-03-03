@@ -1,4 +1,3 @@
-## Filters  
 Currently this tool uses two filters: [main](https://github.com/DrKain/subclean/blob/main/filters/main.json) and [users](https://github.com/DrKain/subclean/blob/main/filters/users.json).  
 These two are combined and loaded by default each time subclean is run, the split files are for readability and organization.  
 
