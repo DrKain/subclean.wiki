@@ -1,1 +1,1 @@
-Welcome to the subclean wiki!
+Please use the sidebar on the right to find what you're looking for
