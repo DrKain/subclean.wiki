@@ -1,5 +1,5 @@
-## Cleaning all subtitles in an entire directory  
-You can clean all the subtitles in a directory using the following NodeJS script:  
+## Cleaning all subtitles
+You can clean all the subtitles in a directory (and all sub-directories) using the following NodeJS script:  
   
 ```javascript  
 const { promisify } = require('util');
