@@ -12,4 +12,4 @@ If a subtitle node matches any of these filters the entire node will be deleted!
 ### Users  
   
 The users filter functions the same as the main filter, but it's limited to usernames that would otherwise not be matched by the main filter.  
-For example: `Fixed by SomePerson42` would not be matched by the main filter. Instead `someperson42` would go into the Users filter matching them by the username.
+For example: `Fixed by SomePerson42` would not be matched by the main filter because `Fixed by` would conflict with legitimate subtitles. Instead `someperson42` would go into the Users filter matching them by the username.  
