@@ -1,32 +1,36 @@
 ## Cleaning all subtitles
-You can clean all the subtitles in a directory (and all sub-directories) using the following NodeJS script:  
   
-```javascript  
-const { promisify } = require('util');
-const exec = require('child_process').execSync;
-const { resolve } = require('path');
-const fs = require('fs');
-const readdir = promisify(fs.readdir);
-const stat = promisify(fs.stat);
+Subclean 1.3.0+ supports the `--sweep` parameter to clean a whole directory (and many, many sub-directories inside it)  
+  
+This will recursively look through sub-directories for subtitle files and add them to a queue. Once the file collection is complete, each subtitle file will be cleaned one by one.
+The cleaned file will overwrite the existing file.
 
-async function getFiles(dir) {
-    const subdirs = await readdir(dir);
-    const files = await Promise.all(subdirs.map(async (subdir) => {
-        const res = resolve(dir, subdir);
-        return (await stat(res)).isDirectory() ? getFiles(res) : res;
-    }));
-    return files.reduce((a, f) => a.concat(f), []);
-}
-
-// Replace 'DIRECTORY_HERE' with where you store your media
-// EG: F:/Media/
-getFiles('DIRECTORY_HERE').then(files => {
-    const subtitles = files.filter(file => require('path').extname(file) === '.srt');
-    for (let sub of subtitles) {
-        const cmd = `subclean "${sub}" -w`;
-        console.log(exec(cmd).toString());
-    }
-})
+```
+subclean --sweep "path/to/media"
 ```  
   
-This will search for any subtitle files and clean them. It's very fast and shouldn't take more than half a second for each file.
+You can also pass `--depth n` to limit how deep subclean will look when finding subtitles.  
+For example `--depth 1` means subclean will only grab files from the first directory.
+By default the depth is set to 10. There is a hard limit of 1-25.
+
+## Depth Map  
+
+```
+TV Series (depth 1)
+|
+├─Breaking Bad (depth 2)
+│  │  poster.png
+|  |  season01-poster.png
+|  |  season02-poster.png
+│  │  
+│  ├─Season 1 (depth 3)
+│  │  │  Episode 1.srt
+│  │  │  Episode 2.srt
+│  │  │  
+│  │  └─Even Deeper (depth 4)
+│  │      │  subtitle.srt
+│  │        
+│  ├─Season 2 (depth 3)
+│  │  │  Episode 1.srt
+│  │  │  Episode 2.srt
+```
