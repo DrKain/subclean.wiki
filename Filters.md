@@ -1,13 +1,19 @@
 Currently this tool uses two filters: [main](https://github.com/DrKain/subclean/blob/main/filters/main.json) and [users](https://github.com/DrKain/subclean/blob/main/filters/users.json).  
 These two are combined and loaded by default each time subclean is run, the split files are for readability and organization.  
 
-All filters must be lowercase.
+**All filters must be lowercase.**
+
+### Regex
+
+Subclean has very basic regex support. I wanted to avoid this as much as possible to prevent slow, intensive cleaning.  
+If you start a filter with a caret (`^`) the filter will use regex to match a node instead of raw text.  
+For example `^subtitles by` will match the line `Subtitles by DrKain` but not `Who were the subtitles by?`. This is because the second example could be a legitimate line by a character in a movie or episode.  
   
 ### Main  
   
 The main filter is used to find links, websites, brands and sometimes phrases that are considered advertising.  
 This filter must be careful to avoid false matches. For example `Fixed by` is not allowed because it's a common phrase.  
-If a subtitle node matches any of these filters the entire node will be deleted!  
+If a subtitle node matches any of these filters the entire node will be deleted, ruining potentially legitimate subtitles.  
   
 ### Users  
   
