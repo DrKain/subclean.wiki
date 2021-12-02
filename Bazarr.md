@@ -1,6 +1,6 @@
 This tool is designed to work with [Bazarr](https://github.com/morpheus65535/bazarr)'s post-processing.  
 
-## Windows:  
+## Windows  
   
 1. Grab the latest build from the [releases](https://github.com/DrKain/subclean/releases) page.  
 2. Unzip and place the executable somewhere Bazarr can access it. For example: `C:\Windows`  
@@ -10,7 +10,7 @@ This tool is designed to work with [Bazarr](https://github.com/morpheus65535/baz
 
 If you get the message `subclean is not recognized as an internal or external command` make sure you have added the directory to the windows [PATH environment variable](https://www.youtube.com/watch?v=gb9e3m98avk)  
 
-## Linux:  
+## Linux  
 
 1. Will add later.  
 
