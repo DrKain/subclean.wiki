@@ -1,4 +1,4 @@
-## Cleaning all subtitles
+## Bulk Cleaning
   
 Subclean 1.3.0+ supports the `--sweep` parameter to clean a whole directory (and many, many sub-directories inside it)  
   
