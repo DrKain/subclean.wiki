@@ -1,8 +1,8 @@
-**NPM:**  
+### NPM
   
 ```npm install -g subclean```  
 
-**Binaries:**  
+### Download
   
 The latest builds are available on the [releases](https://github.com/DrKain/subclean/releases) page.  
 This tool should work on Linux, Windows and MacOS.  
@@ -13,7 +13,7 @@ If using this with [Bazarr by morpheus65535](https://github.com/morpheus65535/ba
   
 ----------------  
   
-## Uninstall:  
+To uninstall:   
   
 **NPM:**  
 
