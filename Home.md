@@ -1,7 +1,16 @@
-### This is the Wiki for [Subclean](https://github.com/DrKain/subclean)  
+## [subclean](https://github.com/DrKain/subclean)  
 
-[Install](https://github.com/DrKain/subclean/wiki/Install) - Installing on any OS  
-[Bazarr](https://github.com/DrKain/subclean/wiki/Bazarr) - If you want help setting this up with Bazarr  
-[Filters](https://github.com/DrKain/subclean/wiki/Filters) - Information about the filters  
-[GitHub](https://github.com/DrKain/subclean) - Source code for this tool  
-[DrKain](https://github.com/DrKain) - The guy that made this tool  
+
+[![NPM](https://img.shields.io/npm/v/subclean)](https://www.npmjs.com/package/subclean) [![NPM](https://img.shields.io/npm/dt/subclean)](https://www.npmjs.com/package/subclean)
+
+![Preview](https://i.imgur.com/iM9UWzw.png)
+
+## What is this?
+
+A CLI package to remove advertising from subtitle files. I originally created this for my Plex server to quickly remove the ads opensubtitles puts in their subtitle files.
+It's very simple to use and should get rid of most subtitle ads or branding without disrupting the subtitles themselves. If you want to use this with Bazarr scroll down to the bottom of the readme.
+
+## Wiki
+
+Please use the sidebar on the right for more information -->
+  
