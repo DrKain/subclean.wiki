@@ -1,11 +1,12 @@
 This tool is designed to work with [Bazarr](https://github.com/morpheus65535/bazarr)'s post-processing for automatic cleaning on any subtitles downloaded.  
+If you don't use bazarr and want to clean your entire library, you can simply use the `--sweep` command. See the [Bulk Cleaning](https://github.com/DrKain/subclean/wiki/Bulk-Cleaning) page for more info.  
 
 ## Binaries
   
 1. Grab the latest build from the [releases](https://github.com/DrKain/subclean/releases) page.  
 2. Unzip and place the executable somewhere Bazarr can access it.   
 3. In Bazarr navigate to Settings → Subtitles → Post Processing  
-4. Enter the command: `subclean "{{subtitles}}" -w -n 2>&1` and save  
+4. Enter the command: `subclean "{{subtitles}}" -w -n` and save  
  
 ## Verify  
 
@@ -29,5 +30,5 @@ If you have [NodeJS](https://nodejs.org/en/) installed, you can simply install, 
 
 ## Example  
   
-![1](https://i.imgur.com/u8es32f.png)  
+![1](https://i.imgur.com/mnrp43s.png)  
 
