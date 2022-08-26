@@ -1,6 +1,13 @@
 This tool is designed to work with [Bazarr](https://github.com/morpheus65535/bazarr)'s post-processing for automatic cleaning on any subtitles downloaded.  
 If you don't use bazarr and want to clean your entire library, you can simply use the `--sweep` command. See the [Bulk Cleaning](https://github.com/DrKain/subclean/wiki/Bulk-Cleaning) page for more info.  
 
+## Note
+  
+As much as I love Bazarr the team behind the tool strongly oppose removing ads from subtitles. Their reply is always something along the lines of [just buy VIP, it's cheap](https://i.imgur.com/gBaYpmV.png). 
+OpenSubtitles VIP is [only $10 a year](https://www.opensubtitles.org/en/support#vip) and removes ads from both the website and any subtitles you download. It's definitely worth the money.  
+However, OpenSubtitles isn't the only subtitle provider out there and a lot of the time downloaded movies or episodes will include synced subtitles with unwanted ads or credits.  
+Additionally, cleaning existing subtitles is **significantly** faster than re-downloading them all after buying VIP.  
+
 ## Binaries
   
 1. Grab the latest build from the [releases](https://github.com/DrKain/subclean/releases) page.  
@@ -30,5 +37,10 @@ If you have [NodeJS](https://nodejs.org/en/) installed, you can simply install, 
 
 ## Example  
   
-![1](https://i.imgur.com/mnrp43s.png)  
+![1](https://i.imgur.com/mnrp43s.png)    
+  
+## Contact Me  
+  
+Questions? Comments? Need help?  
+Feel free to contact me on Discord: Kain#6880
 
