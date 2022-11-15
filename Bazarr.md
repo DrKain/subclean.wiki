@@ -18,18 +18,14 @@ Additionally, cleaning existing subtitles is **significantly** faster than re-do
 ## Verify  
 
 If done correctly you should see something similar [to this](https://i.imgur.com/MaUzQCH.png) in the logs whenever a subtitle is downloaded.  
+If you get the following message: `Nothing returned from command execution` then Bazarr is unable to access subclean, you will need to: 
 
-If you get the following message:  
-  
-```
-subclean is not recognized as an internal or external command
-```
-  
-...make sure you have added the directory to the windows [PATH environment variable](https://www.youtube.com/watch?v=gb9e3m98avk)  
+- Windows: Make sure you have added the directory to the windows [PATH environment variable](https://www.youtube.com/watch?v=gb9e3m98avk).  
+- Linux: Place the binary in `/usr/bin`
 
 ## NodeJS  
 
-If you have [NodeJS](https://nodejs.org/en/) installed, you can simply install, update or uninstall subclean using the following commands:   
+If you have [NodeJS](https://nodejs.org/en/) installed, you can simply install, update or uninstall subclean using the following commands without having to mess around with environment variables and such:  
   
 1. `npm install -g subclean`  
 2. `npm upgrade -g subclean`  
