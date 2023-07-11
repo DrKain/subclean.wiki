@@ -38,5 +38,5 @@ If you have [NodeJS](https://nodejs.org/en/) installed, you can simply install, 
 ## Contact Me  
   
 Questions? Comments? Need help?  
-Feel free to contact me on Discord: Kain#6880
+Feel free to contact me on Discord: @kainsir
 
