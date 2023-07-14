@@ -39,6 +39,9 @@ Options:
   -s, --silent     Silent mode. Nothing logged to console
       --update     Download the latest filters from GitHub
                    This will not update subclean, only the filters!
+      --lang       Force a language filter to be loaded using the 2
+                   character ISO 639-1 code. Also used to download
+                   filters when using --update
 
       --sweep      Bulk subtitle cleaning. Searches for subtitles
                    in multiple directories (and sub-directories)
