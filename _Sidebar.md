@@ -5,9 +5,7 @@
 
 ## Usage
 
-- [Install](https://github.com/DrKain/subclean/wiki/Install)
-  - [npm](https://github.com/DrKain/subclean/wiki/Install#Node-Package-Manager)
-  - [download](https://github.com/DrKain/subclean/wiki/Install#download)
+- [Install / download](https://github.com/DrKain/subclean/wiki/Install)
 - [Node Module](https://github.com/DrKain/subclean/wiki/Node-Module)
 
 ## Extra Help
