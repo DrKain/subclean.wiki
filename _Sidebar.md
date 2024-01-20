@@ -1,10 +1,13 @@
 ## Home
 
-- [main](https://github.com/DrKain/subclean/wiki)
+- [Home](https://github.com/DrKain/subclean/wiki)
+- [Support](https://github.com/DrKain/subclean/wiki#show-your-support)
 
 ## Usage
 
 - [Install](https://github.com/DrKain/subclean/wiki/Install)
+  - [npm](https://github.com/DrKain/subclean/wiki/Install#Node-Package-Manager)
+  - [download](https://github.com/DrKain/subclean/wiki/Install#download)
 - [Node Module](https://github.com/DrKain/subclean/wiki/Node-Module)
 
 ## Extra Help
