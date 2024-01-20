@@ -1,2 +1,2 @@
-<sup>Questions? Comments? Need help?  
-Feel free to contact me on Discord: @drkain</sup>
+_Questions? Comments? Need help?  
+Feel free to contact me on Discord: @drkain_
