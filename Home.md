@@ -5,7 +5,7 @@
 [![Maintenance](https://img.shields.io/badge/Maintained%3F-yes-green.svg)](https://github.com/DrKain/subclean/graphs/commit-activity)
 [![License: MIT](https://img.shields.io/github/license/DrKain/subclean)](https://github.com/DrKain/subclean/blob/master/LICENSE)
 
-> A powerful CLI tool to remove advertising from subtitle files. Made for personal media servers with full support for automation tools like Bazarr. Simple to use and frequently updated with new filters.
+> A powerful CLI tool and node module to remove advertising from subtitle files. Made for personal media servers with full support for automation tools like Bazarr. Simple to use and frequently updated with new filters.
 
 ![Preview](https://i.imgur.com/iM9UWzw.png)
 
@@ -32,8 +32,8 @@ Bulk: subclean --sweep "path/to/media"
 Options:
   -i, --input      The file you want to clean
   -o, --output     Where to write the cleaned file (defaults to input)
-  -w, --overwrite  Overwrite the output file if it already exists     
-  -c, --clean      Delete the input file before writing the output    
+  -w, --overwrite  Overwrite the output file if it already exists
+  -c, --clean      Delete the input file before writing the output
   -v, --version    Display current version
   -n, --no-check   Don't check for a new package version
   -s, --silent     Silent mode. Nothing logged to console
@@ -69,19 +69,15 @@ subclean --sweep
 
 ## 📝 Filters
 
-When you run `subclean --update` new filters will be downloaded from GitHub.
-The location of these files may differ depending on what OS you are using.
-If the downloaded filters do not exist or can not be accessed the internal filters will be used instead
-
-You can create `custom.json` alongside the downloaded filters. Subclean will automatically load this and apply it when cleaning. You can verify this is being loaded by running `subclean --debug`. You should see a message similar to `Loaded n filters from custom`
+When you run `subclean --update` new filters will be downloaded from GitHub. The location of these files may differ depending on what OS you are using. More information in the [wiki](https://github.com/DrKain/subclean/wiki/Filters)
 
 ## 👤 Author
 
 This project was made by **Kain (ksir.pw)**
 
--   Website: [ksir.pw](https://ksir.pw)
--   Github: [@DrKain](https://github.com/DrKain)
--   Discord: drkain
+- Website: [ksir.pw](https://ksir.pw)
+- Github: [@DrKain](https://github.com/DrKain)
+- Discord: drkain
 
 ## 🤝 Contributing
 
