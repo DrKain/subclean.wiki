@@ -1,3 +1,7 @@
+## Home
+
+- [main](https://github.com/DrKain/subclean/wiki)
+
 ## Usage
 
 - [Install](https://github.com/DrKain/subclean/wiki/Install)
