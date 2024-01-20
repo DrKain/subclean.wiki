@@ -86,7 +86,7 @@ Feel free to check [issues page](https://github.com/DrKain/subclean/issues).
 
 ## Show your support
 
-Give a ⭐️ if this project helped you!
+Please give a ⭐️ if this project helped you!
 
 ## 📝 License
 
