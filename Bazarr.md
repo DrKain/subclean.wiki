@@ -41,8 +41,3 @@ If you have [NodeJS](https://nodejs.org/en/) installed, you can simply install, 
 ## Example
 
 ![1](https://i.imgur.com/mnrp43s.png)
-
-## Contact Me
-
-Questions? Comments? Need help?  
-Feel free to contact me on Discord: @drkain
