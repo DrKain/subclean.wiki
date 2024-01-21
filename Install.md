@@ -21,7 +21,7 @@ npm install -g subclean
 And to update or uninstall:
 
 ```sh
-npm update -g subclean
+npm upgrade -g subclean
 npm uninstall -g subclean
 ```
 
