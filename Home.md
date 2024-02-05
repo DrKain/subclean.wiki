@@ -22,6 +22,8 @@ Or you can build it yourself: `npm install && npm run build`
 
 ## Usage
 
+> If you are using this as a node module scroll down to the [node module/npm](#node-module) section.
+
 If using Bazarr, please see the [wiki page](https://github.com/DrKain/subclean/wiki/Bazarr).
 
 ```
@@ -39,9 +41,6 @@ Options:
   -s, --silent     Silent mode. Nothing logged to console
       --update     Download the latest filters from GitHub
                    This will not update subclean, only the filters!
-      --lang       Force a language filter to be loaded using the 2
-                   character ISO 639-1 code. Also used to download
-                   filters when using --update
 
       --sweep      Bulk subtitle cleaning. Searches for subtitles
                    in multiple directories (and sub-directories)
@@ -69,15 +68,73 @@ subclean --sweep
 
 ## 📝 Filters
 
-When you run `subclean --update` new filters will be downloaded from GitHub. The location of these files may differ depending on what OS you are using. More information in the [wiki](https://github.com/DrKain/subclean/wiki/Filters)
+When you run `subclean --update` new filters will be downloaded from GitHub.
+The location of these files may differ depending on what OS you are using.
+If the downloaded filters do not exist or can not be accessed the internal filters will be used instead
+
+You can create `custom.json` alongside the downloaded filters. Subclean will automatically load this and apply it when cleaning. You can verify this is being loaded by running `subclean --debug`. You should see a message similar to `Loaded n filters from custom`
+
+## Node Module
+
+As of 1.6.2 and above this can now be used as a node module, allowing you to pass raw text through the `cleanRaw` function. Usage is as follows:
+
+```npm
+npm install subclean --save
+```
+
+```ts
+import { subclean } from 'subclean';
+
+const testdata = `1
+00:00:06,000 --> 00:00:12,074
+Watch Movies, TV Series and Live Sports
+Signup Here -> WWW.ADMITME.APP
+
+2
+00:00:27,319 --> 00:00:28,820
+Or you can remove that annoying ad using subclean!
+
+3
+00:00:28,903 --> 00:00:30,447
+Now with support for node modules.`;
+
+subclean.cleanRaw(testdata).then(console.log);
+```
+
+Result:
+
+```
+1
+00:00:27,319 --> 00:00:28,820
+Or you can remove that annoying ad using subclean!
+
+2
+00:00:28,903 --> 00:00:30,447
+Now with support for node modules.
+```
+
+You can still pass arguments to customize the process.
+
+```ts
+const config = { nochains: true, ne: true };
+subclean.cleanRaw(testdata, config).then(console.log);
+```
+
+If the data is invalid you will receive an error
+
+```ts
+const testdata = `this is invalid data`;
+subclean.cleanRaw(testdata).then(console.log).catch(console.log);
+// Error: Unable to parse subtitles
+```
 
 ## 👤 Author
 
 This project was made by **Kain (ksir.pw)**
 
-- Website: [ksir.pw](https://ksir.pw)
-- Github: [@DrKain](https://github.com/DrKain)
-- Discord: drkain
+-   Website: [ksir.pw](https://ksir.pw)
+-   Github: [@DrKain](https://github.com/DrKain)
+-   Discord: drkain
 
 ## 🤝 Contributing
 
@@ -86,7 +143,7 @@ Feel free to check [issues page](https://github.com/DrKain/subclean/issues).
 
 ## Show your support
 
-Please give a ⭐️ if this project helped you!
+Give a ⭐️ if this project helped you!
 
 ## 📝 License
 
